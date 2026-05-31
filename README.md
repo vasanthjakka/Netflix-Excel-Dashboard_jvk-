@@ -12,7 +12,8 @@ An interactive Excel dashboard built to analyze Netflix content trends.
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard](<img width="1354" height="716" alt="image" src="https://github.com/user-attachments/assets/910e3816-536d-46cd-9e32-00fd21165ed0" />
+)
 
 ## Key Insights
 - Movies dominate Netflix content.
